@@ -6,18 +6,17 @@ import org.springframework.web.bind.annotation.ResponseBody;
 
 @Controller
 public class MainController {
-    @GetMapping("/")
+    @GetMapping("/sbb")
     @ResponseBody
     public String index() {
         System.out.println("index() 메서드 호출됨!");
 
-        return "메롱";
+        return "안녕하세요 sbb에 오신것을 환영합니다.";
     }
 
-    @GetMapping("/hello")
-    @ResponseBody
-    public String hello() {
+    @GetMapping("/")
+    public String root() {
         System.out.println("hello() 메서드 호출됨!");
-        return " 안녕하세요";
+        return "redirect:/question/list";
     }
 }

@@ -1,24 +1,26 @@
-package com.mysite.sbb;
+package com.mysite.sbb.answer;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.Id;
+import com.mysite.sbb.question.Question;
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 
 import java.time.LocalDateTime;
 
 import static jakarta.persistence.GenerationType.IDENTITY;
 
 @Entity
-public class Question {
+@Setter
+@Getter
+public class Answer {
     @Id
     @GeneratedValue(strategy = IDENTITY)
     private int id;
 
     private LocalDateTime createDate;
 
-    @Column(length = 200)
-    private String subject;
+    @ManyToOne
+    private Question question;
 
     @Column(columnDefinition = "TEXT")
     private String content;
