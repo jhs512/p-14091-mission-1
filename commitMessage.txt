@@ -1,0 +1,74 @@
+git add .;
+git commit -m "refactor: apply formErrorsFragment in question_form template";
+git push origin main
+
+git commit --allow-empty -m "2-16 start"
+
+refactor: apply formErrorsFragment in question_form template
+refactor: apply formErrorsFragment in question_detail template
+feat: add formErrorsFragment to display validation error template
+fix: correct POST /create redirect path to /question/list
+feat: add AnswerForm parameter to /detail/{id} enpoint
+feat: add validation messages in question_detail template
+feat: add validation for answer creation in AnswerController
+feat: add AnswerForm for validation
+refactor: bind inputs using th:field in question_form template
+feat: add /question/create GET endpoint in QuestionController
+feat: add validation feedback to question_form template
+feat: add validation for question creation using QuestionForm
+feat: add QuestionForm for validation annotations
+feat: add validation dependency
+feat: connect question createion endpoint to service layer
+feat: implement question creation service method
+feat: add root redirect to /question/list
+refactor: update question create mapping to POST
+feat: add question_form template
+feat: add /question/create GET endpoint in QuestionController
+feat: add create question qutton in question_list template
+chore: remove unused style.css content
+feat: apply layout inheritance in question_detail template
+fix: change /answer/create/{id} endpoint from GET to POST
+feat: add AnswerController with /answer/create/{id} endpoint
+feat: add form to post answers in question_detail template
+Docs: add detailed explanation for previous commit f7ea36f - fix: correct typo in question_detail template
+refactor: add @RequestMapping("/question") to QuestionController
+feat: render question details in question_detail template
+feat: add question to model in /question/detail/{id} endpoint
+fix: import DataNotFoundException in QuestionService
+feat: create custom DataNotFoundException
+feat: add getQuestion(id) method to QuestionService
+feat: add question_detail template
+feat: add /question/detail/{id} endpoint in QuestionController
+feat: add links to question details in question_list template
+refactor: use service instead of repistory in QuestionController
+feat: add QuestionService with getList method
+feat: add / endpoint to redirect to /question/list
+fix: correct tag and correct syntax in question_list template
+feat : add question list table to question_list template
+fix: add missing semicolon in QuestionController
+feat: fetch questions from repository and add to model
+feat: fetch Questions from QuestionRepository and add questions to model in /question/list
+feat: Update /question/list endpoint to render question_html template
+feat: Add question_list.html template
+feat: add AnswerRepository
+feat: add OneToMany at Question entity
+feat: add junit dependency
+git add src/test/java/com/mysite/sbb/
+feat: add path
+chore: move test files to new package
+test: add questionRepository save test
+test: add QuestionRepository findAll tests
+chore : remove junit jupiter dependency from build.gradle.kts
+test: add QuestionRepository findById tests
+feat: add findBySubject method at QuestionRepository
+chore: enable sql logging in application.yml
+feat: add findBySubjectAndContent method to QuestionRepository
+test: add tests for findBySubjectAndContent method of QuestionRepository to feat: add findBySubjectLike method to QuestionRepository
+test: add tests for findBySubjectLike method
+test: add tests for updating question entity
+test: add tests for deleting Question entity in repository
+test: Add tests for saving Answer entity
+chore: Add missing @Test annotation to test file
+test: Add tests for finding answer entity
+test: Add tests for finding Answer entities via Question entity
+feat: add /question/list endpoint at QuestionController
